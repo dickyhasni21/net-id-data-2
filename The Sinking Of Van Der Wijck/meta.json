@@ -1,0 +1,55 @@
+{
+  "title": "The Sinking Of Van Der Wijck",
+  "description": "",
+  "tags": [],
+  "sourceFile": "The Sinking Of Van Der Wijck.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "The Sinking Of Van Der Wijck.Indonesian.srt",
+      "cues": 2065,
+      "default": true
+    },
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "The Sinking Of Van Der Wijck.Indonesian [Original] (forced).srt",
+      "cues": 398,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "The Sinking Of Van Der Wijck.English.srt",
+      "cues": 1710,
+      "default": false
+    },
+    {
+      "id": "chinese_simplified",
+      "lang": "zh",
+      "label": "Chinese (Simplified)",
+      "file": "subs/chinese_simplified.vtt",
+      "sourceFile": "The Sinking Of Van Der Wijck.Chinese (Simplified).srt",
+      "cues": 1721,
+      "default": false
+    },
+    {
+      "id": "chinese_traditional",
+      "lang": "zh",
+      "label": "Chinese (Traditional)",
+      "file": "subs/chinese_traditional.vtt",
+      "sourceFile": "The Sinking Of Van Der Wijck.Chinese (Traditional).srt",
+      "cues": 1721,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T02:21:59Z"
+}
